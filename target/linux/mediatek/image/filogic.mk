@@ -960,7 +960,7 @@ define Device/comfast_mt7981_common-ubootmod
 	fit lzma $$(KDIR)/image-$$(firstword $$(DEVICE_DTS)).dtb with-initrd | pad-to 64k
   KERNEL_INITRAMFS_SUFFIX := -recovery.itb
   ARTIFACTS := preloader.bin bl31-uboot.fip
-  ARTIFACT/preloader.bin := mt7981-bl2 spim-nand-ddr3-1866 | pad-to 2048
+  ARTIFACT/preloader.bin := mt7981-bl2 spim-nand-ddr3-1866mhz | pad-to 2048
   ARTIFACT/bl31-uboot.fip := mt7981-bl31-uboot comfast_$(2) | pad-to 2048
 endef
 
