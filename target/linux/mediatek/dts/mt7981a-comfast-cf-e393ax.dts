@@ -4,7 +4,7 @@
 #include "mt7981b-comfast-common.dtsi"
 
 / {
-	model = "COMFAST CF-E393AX";
+	model = "COMFAST CF-E393AX / CF-E395AX";
 	compatible = "comfast,cf-e393ax", "mediatek,mt7981";
 
 	aliases {
