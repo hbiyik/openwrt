@@ -28,7 +28,7 @@
 };
 
 &gpio_keys {
-	mode_button {
+	mesh_button {
 		label = "mode";
 		linux,code = <BTN_0>;
 		gpios = <&pio 0 GPIO_ACTIVE_LOW>;
